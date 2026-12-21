@@ -1,0 +1,55 @@
+{
+  "name": "dtcg-mcp",
+  "version": "0.1.0",
+  "description": "MCP server that gives coding agents your W3C DTCG design tokens, resolver modes and component rules, and lints UI code for hard-coded values that should be tokens.",
+  "scripts": {
+    "build": "tsc",
+    "prepare": "tsc",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "design-tokens",
+    "dtcg",
+    "design-system",
+    "terrazzo",
+    "lint",
+    "tailwind",
+    "ai-agent"
+  ],
+  "author": "Yoonsoo Kim (https://github.com/bbabi0901)",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.6.0",
+    "@terrazzo/parser": "^2.11.0",
+    "@terrazzo/token-tools": "^2.11.0",
+    "colorjs.io": "^0.7.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.6.0",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  },
+  "type": "module",
+  "bin": {
+    "dtcg-mcp": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bbabi0901/dtcg-mcp.git"
+  },
+  "mcpName": "io.github.bbabi0901/dtcg-mcp"
+}

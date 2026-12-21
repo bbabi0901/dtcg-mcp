@@ -1,0 +1,14 @@
+{
+  "color": {
+    "$type": "color",
+    "bg": {
+      "surface": { "$value": "{color.gray.0}", "$description": "Default page and card background." },
+      "muted": { "$value": "{color.gray.100}" }
+    },
+    "text": {
+      "default": { "$value": "{color.gray.900}" },
+      "muted": { "$value": "{color.gray.500}" },
+      "link": { "$value": "{color.blue.500}" }
+    }
+  }
+}
