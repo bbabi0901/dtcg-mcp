@@ -1,5 +1,7 @@
 # dtcg-mcp
 
+[![npm](https://img.shields.io/npm/v/dtcg-mcp)](https://www.npmjs.com/package/dtcg-mcp) [![dtcg-mcp MCP server](https://glama.ai/mcp/servers/bbabi0901/dtcg-mcp/badges/score.svg)](https://glama.ai/mcp/servers/bbabi0901/dtcg-mcp)
+
 An MCP server that gives coding agents your [W3C DTCG](https://www.designtokens.org/tr/2025.10/format/) design tokens and component rules, and lints the UI code they write for values that should have been tokens.
 
 It reads token files the way [Terrazzo](https://terrazzo.app) does, including [resolver files](https://www.designtokens.org/tr/2025.10/resolver/) with modes such as light and dark. That lets it catch a mistake other linters miss: `background: #ffffff` looks right in light mode, but if `#ffffff` is `color.bg.surface` and that token is `#0b1220` in dark mode, the hard-coded value breaks dark mode. dtcg-mcp reports that as an error and gives the replacement.
